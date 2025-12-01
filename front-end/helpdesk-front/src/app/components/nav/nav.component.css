@@ -1,0 +1,143 @@
+.container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- MENU LATERAL (SIDENAV) --- */
+.sidenav {
+    width: 17rem;
+    /* Fundo: Gradiente do Verde Profundo para o Azul Profundo */
+    background: linear-gradient(180deg, #064e3b 0%, #0f172a 100%);
+    color: #e2e8f0;
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 4px 0 15px rgba(0, 0, 0, 0.25);
+}
+
+.header-sidenav {
+    /* Centralização Flexbox */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 0 2rem 0;
+    background: rgba(0, 0, 0, 0.15); /* Sombra suave para separar o header */
+}
+
+.header-sidenav h2 {
+    margin-top: 15px;
+    font-weight: 600;
+    font-size: 1.4rem;
+    color: #fff;
+    letter-spacing: 0.5px;
+}
+
+.header-sidenav p {
+    font-size: 0.85rem;
+    color: #34d399; /* Verde Esmeralda claro */
+    margin-top: 5px;
+}
+
+/* --- AVATAR DO PERFIL --- */
+.img-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    /* Borda: Gradiente Verde Esmeralda -> Azul Royal */
+    background: linear-gradient(135deg, #10b981, #3b82f6); 
+    padding: 3px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.4);
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.img-avatar mat-icon {
+    background-color: #fff;
+    color: #065f46; /* Verde escuro para o ícone */
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+}
+
+/* --- LISTA DE NAVEGAÇÃO --- */
+.nav-list {
+    padding-top: 1.5rem;
+}
+
+.nav-list a {
+    color: #cbd5e1; /* Cinza azulado claro */
+    font-weight: 500;
+    margin: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    height: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.nav-list mat-icon {
+    margin-right: 12px;
+    color: #6ee7b7; /* Verde água */
+}
+
+/* Hover nos itens */
+.nav-list a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    transform: translateX(5px);
+}
+
+.nav-list a:hover mat-icon {
+    color: #fff;
+}
+
+/* --- ITEM ATIVO (BOTÃO SELECIONADO) --- */
+.active-link {
+    /* Verde Esmeralda Sólido */
+    background: #059669 !important; 
+    color: #fff !important;
+    box-shadow: 0 4px 12px rgba(5, 150, 105, 0.4); /* Sombra esverdeada */
+}
+
+.active-link mat-icon {
+    color: #fff !important;
+}
+
+/* Botão Sair */
+.logout-item {
+    margin-top: 3rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logout-item:hover {
+    background-color: rgba(239, 68, 68, 0.15) !important;
+    color: #fca5a5 !important;
+}
+
+.logout-item:hover mat-icon {
+    color: #fca5a5 !important;
+}
+
+/* --- TOOLBAR SUPERIOR --- */
+.main-toolbar {
+    background-color: #fff;
+    color: #0f172a; /* Texto escuro (Slate) */
+    height: 70px;
+    box-shadow: 0px 4px 6px -1px rgba(0, 0, 0, 0.05);
+    z-index: 10;
+    padding: 0 2rem;
+}
+
+.content {
+    padding: 30px;
+    /* Fundo da página: Um verde menta extremamente pálido, quase branco */
+    background-color: #ecfdf5; 
+    min-height: calc(100vh - 70px);
+}

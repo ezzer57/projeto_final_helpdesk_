@@ -1,0 +1,63 @@
+.container {
+width: 100%;
+max-width: 700px;
+margin: 2rem auto;
+padding: 2rem;
+background-color: #fff;
+border-radius: 8px;
+box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+text-align: center;
+color: #2c3e50;
+margin-bottom: 2rem;
+font-size: 2rem;
+font-weight: 500;
+}
+
+.form {
+display: flex;
+flex-direction: column; /* Força um campo embaixo do outro */
+gap: 10px;
+}
+
+.section {
+display: flex;
+justify-content: center;
+gap: 20px;
+margin-bottom: 1.5rem;
+}
+
+mat-form-field {
+width: 100%;
+font-size: 1rem;
+}
+
+/* Classe especial para colocar dois campos na mesma linha (ex: Status e Prioridade) */
+.status-prioridade {
+display: flex;
+justify-content: space-between;
+gap: 20px;
+}
+
+.status-prioridade mat-form-field {
+width: 100%;
+}
+
+.textarea {
+min-height: 120px;
+resize: vertical;
+}
+
+button {
+width: 100%;
+height: 50px;
+font-size: 1.1rem;
+margin-top: 10px;
+letter-spacing: 1px;
+}
+
+mat-icon {
+margin-right: 8px;
+}

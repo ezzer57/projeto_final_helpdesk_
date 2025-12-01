@@ -1,0 +1,81 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    /* Fundo Gradiente: Verde Escuro -> Azul Noturno */
+    background: linear-gradient(135deg, #064e3b 0%, #0f172a 100%);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+}
+
+/* Animação suave no fundo para dar vida */
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.form {
+    /* MUDANÇA NA CAIXA: Fundo branco com leve transparência */
+    background: rgba(255, 255, 255, 0.95);
+    width: 24rem;
+    padding: 3rem 2.5rem;
+    border-radius: 12px;
+    text-align: center;
+    
+    /* Borda colorida no topo para destaque */
+    border-top: 5px solid #059669; /* Verde Esmeralda */
+    
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+    position: relative;
+    overflow: hidden;
+}
+
+h1 {
+    color: #0f172a; /* Azul escuro quase preto */
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+    font-size: 2.2rem;
+    letter-spacing: -1px;
+}
+
+p {
+    color: #64748b; /* Cinza suave */
+    margin-bottom: 2.5rem;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.full-width {
+    width: 100%;
+    margin-bottom: 0.5rem;
+}
+
+.btn-login {
+    width: 100%;
+    height: 3.5rem;
+    font-size: 1rem;
+    margin-top: 1.5rem;
+    border-radius: 8px;
+    /* Botão Verde sólido e forte */
+    background-color: #059669; 
+    color: white;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(5, 150, 105, 0.3);
+}
+
+.btn-login:hover {
+    background-color: #047857; /* Verde um pouco mais escuro no hover */
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(5, 150, 105, 0.4);
+}
+
+.btn-login:disabled {
+    background-color: #cbd5e1;
+    color: #94a3b8;
+    transform: none;
+    box-shadow: none;
+}

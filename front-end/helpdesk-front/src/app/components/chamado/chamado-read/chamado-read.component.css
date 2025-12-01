@@ -1,0 +1,32 @@
+.container {
+    width: 40rem;
+    margin: auto;
+    padding: 2rem;
+    margin-top: 2rem;
+}
+
+.fullWidth {
+    width: 100%;
+}
+
+.status-prioridade {
+    display: flex;
+    justify-content: space-between;
+}
+
+.status-prioridade mat-form-field {
+    width: 48%;
+}
+
+.textarea {
+    height: 100px;
+    resize: none;
+}
+
+button {
+    margin-top: 1rem;
+}
+
+h1 {
+    text-align: center;
+}

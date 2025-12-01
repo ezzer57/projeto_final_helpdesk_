@@ -1,0 +1,65 @@
+<mat-sidenav-container class="container">
+    
+    <!-- MENU LATERAL -->
+    <mat-sidenav #sidenav class="sidenav" mode="side" opened="true">
+        <div class="header-sidenav">
+            <div class="img-avatar">
+                <mat-icon class="avatar-icon">person</mat-icon>
+            </div>
+            <h2>HelpDesk</h2>
+            <p>Bem-vindo, Admin</p>
+        </div>
+
+        <mat-divider></mat-divider>
+
+        <mat-nav-list class="nav-list">
+            <a mat-list-item routerLink="home" routerLinkActive="active-link">
+                <mat-icon>home</mat-icon>
+                <span>Home</span>
+            </a>
+            
+            <a mat-list-item routerLink="tecnicos" routerLinkActive="active-link">
+                <mat-icon>account_circle</mat-icon>
+                <span>Técnicos</span>
+            </a>
+
+            <a mat-list-item routerLink="clientes" routerLinkActive="active-link">
+                <mat-icon>person</mat-icon>
+                <span>Clientes</span>
+            </a>
+
+            <a mat-list-item routerLink="chamados" routerLinkActive="active-link">
+                <mat-icon>support_agent</mat-icon>
+                <span>Chamados</span>
+            </a>
+
+            <a mat-list-item (click)="logout()" class="logout-item">
+                <mat-icon>logout</mat-icon>
+                <span>Sair</span>
+            </a>
+        </mat-nav-list>
+    </mat-sidenav>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <mat-sidenav-content>
+        
+        <!-- HEADER (BARRA SUPERIOR) -->
+        <mat-toolbar color="primary" class="main-toolbar">
+            <button mat-icon-button (click)="sidenav.toggle()">
+                <mat-icon>menu</mat-icon>
+            </button>
+            <span>HelpDesk</span>
+            <span class="spacer"></span>
+            <button mat-icon-button (click)="logout()">
+                <mat-icon>exit_to_app</mat-icon>
+            </button>
+        </mat-toolbar>
+
+        <!-- ONDE AS TELAS CARREGAM -->
+        <div class="content">
+            <router-outlet></router-outlet>
+        </div>
+
+    </mat-sidenav-content>
+
+</mat-sidenav-container>
